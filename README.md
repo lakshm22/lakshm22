@@ -99,6 +99,7 @@ I enjoy understanding how applications work beyond the interface—from API desi
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,javascript,react,postman,vscode&theme=dark" />
 </p>
+<br>
 
 ## 🌐 Backend First Frontend Design
 
