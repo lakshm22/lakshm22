@@ -100,20 +100,7 @@ I enjoy understanding how applications work beyond the interface—from API desi
 <img src="https://skillicons.dev/icons?i=html,css,javascript,react,postman,vscode&theme=dark" />
 </p>
 
-## ☕ Java Engineering
-
-My main language and the foundation of my backend journey.
-
-- Object-oriented programming and clean code
-- Collections, generics, and exception handling
-- Data structures and algorithms
-- Java streams and functional programming fundamentals
-- Multithreading and concurrency
-- JVM fundamentals and memory management
-
-**Framework focus:** Spring Boot, dependency injection, REST APIs, and database integration.
-
-## 🌐 Full Stack
+## 🌐 Backend First Frontend Design
 
 Backend remains my primary focus, but understanding the frontend helps me build and debug complete applications.
 
@@ -164,7 +151,7 @@ My goal is to understand how frontend clients communicate with backend services,
 
 ## 🏗️ Systems Design
 
-I'm interested in how software behaves as systems grow in complexity.
+I'm curious about how software behaves as systems grow in complexity.
 
 - API design and service boundaries
 - Client-server architecture
